@@ -1,0 +1,22 @@
+# Ignore data (datasets stay local)
+data/
+
+# Large files
+*.csv
+*.json
+*.json.gz
+
+# Python
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Models
+models/*.pkl
+
+# OS / editor junk
+*.lnk
+*.exe
+*.pdf
+.DS_Store
+Thumbs.db
