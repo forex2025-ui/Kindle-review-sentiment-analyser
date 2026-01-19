@@ -14,8 +14,7 @@ Amazon Review datasets by Julian McAuley.
 Dataset is not included due to GitHub size limits.
 
 Source:
-https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023
-
+https://cseweb.ucsd.edu/~jmcauley/datasets/amazon/links.html
 ## Run
 ```bash
 pip install -r requirements.txt
